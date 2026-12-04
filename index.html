@@ -1,62 +1,141 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Brie's Portfolio</title>
+    <title>Brie's Universal Design Portfolio</title>
 
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
     <a class="skip-link" href="#main-content">Skip to main content</a>
 
     <!-- header -->
     <header>
-        <h1>Brie Brocato's Universal Design Portfolio</h1>
+        <h1>Brie Brocato</h1>
+        <p class="header-subtitle">Universal Design Portfolio</p>
+
     </header>
 
 
     <!-- nav bar -->
-    <nav>
-        <h2 class="sr-only">Main navigation</h2>
-    
+    <nav aria-labelledby="nav-heading">
+        <h2 id="nav-heading" class="sr-only">Main navigation</h2>
+
         <ul>
             <li> <a href="semantics2.html">Lab 2: HTML Basics</a> </li>
             <li> <a href="animal-crossing.html">Lab 3: Tables and Forms</a> </li>
             <li><a href="sims4.html">Lab 4: Accessible CSS Layout</a></li>
             <li><a href="Project/index.html">Final Project: Designing Websites for Everyone</a></li>
 
-            
+
         </ul>
     </nav>
 
-    
+
 
     <!-- about me -->
     <main id="main-content" tabindex="-1">
         <section id="about-me">
 
-        <h2>About Me</h2>
+            <h2>About Me</h2>
 
-            
-        <div class="about-me-grid">
-            <div class="about-me-text">
-                <p>Hi my name is Brie, and I am a senior Computer Science student at CU Boulder.  My favorite part about computer science is 
-                design because I enjoy being able to use my creativity to make projects look visually appealing.  I currently work as IT Support, 
-                where I help troubleshoot issues for law firms.  In my freetime, I love to do anything active or outside.  My favorite outdoor activities are skiing, hiking, running, and weigth lifting.
-                I also enjoy trying new baking recipes, reading, and hanging out with my friends.</p>
+
+            <div class="about-me-grid">
+                <div class="about-me-text">
+                    <p>Hi my name is Brie, and I am a senior Computer Science
+                        student at CU Boulder. My favorite part of computer science
+                        is design because I enjoy using my creativity to make
+                        projects visually appealing. I currently work in IT support,
+                        where I help troubleshoot issues for law firms.</p>
+
+                    <p>
+                        In my free time, I love doing anything active or outdoors.
+                        Some of my favorite activities are skiing, hiking, running,
+                        and weightlifting. I also enjoy trying new baking recipes,
+                        reading, and hanging out with my friends.
+                    </p>
+                </div>
+
+
+                <div class="about-me-image">
+                    <img src="img/me.png" alt="Brie with a yellow unmbrella" class="about-me-photo" width="300"
+                        height="300">
+                </div>
             </div>
-
-
-            <div class="about-me-image">
-                <img src="img/me.png" alt="A photo of Brie with a yellow unmbrella" class="about-me-photo" width="300" height="300">
-            </div>
-        </div>
 
         </section>
+        <section id="projects">
+            <h2>My Projects</h2>
+            <p>Explore my work in universal design and web accessibility.</p>
+
+            <div class="project-grid">
+
+                <article class="project-card">
+                <p class="project-label">Lab 2</p>
+                    <h3>HTML Basics</h3>
+                    <p>
+                        Exploring semantic HTML and the fundamentals
+                        of building a structured web page.
+                    </p>
+                    <a href="semantics2.html">View HTML Basics</a>
+                </article>
+
+                <article class="project-card">
+                    <p class="project-label">Lab 3</p>
+                    <h3>Tables and Forms</h3>
+                        <p>
+                        Creating accessible tables and forms while
+                        considering keyboard navigation and screen readers.
+                                </p>
+                    <a href="animal-crossing.html">View Tables and Forms</a>
+                </article>
+
+                    <article class="project-card">
+                    <p class="project-label">Lab 4</p>
+                    <h3>Accessible CSS Layout</h3>
+                    <p>
+                        Using CSS Grid, flexbox, and responsive design
+                        to create an accessible website.
+                                </p>
+                    <a href="sims4.html">View Accessible CSS Layout</a>
+                </article>
+                <article class="project-card">
+
+                    <p class="project-label">Final Project</p>
+                    <h3>Designing Websites for Everyone</h3>
+                    <p>
+                        An educational website arguing for the importance of universal design.
+                    </p>
+                    <a href="Project/index.html">View Universal Design Website</a>
+                </article>
+
+            </div>
+        </section>
+
+
+
     </main>
 
 
+
+<footer>
+    <p>Brie Brocato - Universal Design Portfolio</p>
+
     
+</footer>
+
+
+
 </body>
+
 </html>
