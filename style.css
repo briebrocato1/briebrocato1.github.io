@@ -145,6 +145,10 @@ nav a:focus-visible {
 /* from google */
     }
 
+nav .sr-only {
+    color: #ffffff;
+}
+
 /* About Me */
 
 
