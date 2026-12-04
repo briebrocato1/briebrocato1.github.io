@@ -1,16 +1,24 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>What | Designing Websites for Everyone</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
     <a class="skip-link" href="#main-content">Skip to main content</a>
 
     <header>
+        <p class="eyebrow">01 / Understand</p>
         <h1>What Is Universal Design?</h1>
     </header>
 
@@ -23,15 +31,364 @@
         </ul>
     </nav>
 
-    <main id="main-content" tabindex="-1">
-        <section>
-            <h2>Understanding Universal Design</h2>
-            <p>Content coming soon.</p>
-        </section>
-    </main>
+<main id="main-content" tabindex="-1">
+
+    <section class="intro">
+        <h2>Understanding Universal Design</h2>
+        <p>
+            Universal design is an approach to creating products,
+            environments, and experiences that accommodate the widest
+            possible range of people without requiring separate or
+            specialized designs.
+        </p>
+        <p>
+            In web development, universal design means considering
+            differences in abilities, technology, age, language,
+            and experience throughout the design process. Rather than
+            designing for an assumed average user, developers should
+            recognize that every person interacts with technology
+            differently.
+        </p>
+        <p>
+            Universal design does not mean that everyone must interact
+            with a website in exactly the same way. Instead, it means
+            providing different ways for people to achieve the same goals.
+        </p>
+    </section>
+
+    <section>
+        <h2>The Seven Principles of Universal Design</h2>
+        <p>
+            In 1997, the Center for Universal Design at North Carolina
+            State University developed seven principles to guide the
+            creation of more universally usable designs. These principles
+            can also be applied to digital experiences.
+        </p>
+
+        <div class="principles-grid">
+
+            <article class="principle-card">
+                <p class="principle-number">01</p>
+                <h3>Equitable Use</h3>
+                <p>
+                    Give people comparable access to the same
+                    information and functionality.
+                </p>
+                <p class="example">
+                    <strong>Web example:</strong> Making an online
+                    registration form accessible to both mouse and
+                    screen reader users.
+                </p>
+            </article>
+
+            <article class="principle-card">
+                <p class="principle-number">02</p>
+                <h3>Flexibility in Use</h3>
+                <p>
+                    Offer multiple ways to interact with a design.
+                </p>
+                <p class="example">
+                    <strong>Web example:</strong> Allowing users to
+                    navigate with a keyboard, mouse, touchscreen,
+                    or assistive technology.
+                </p>
+            </article>
+
+            <article class="principle-card">
+                <p class="principle-number">03</p>
+                <h3>Simple and Intuitive Use</h3>
+                <p>
+                    Make interactions understandable without
+                    unnecessary complexity.
+                </p>
+                <p class="example">
+                    <strong>Web example:</strong> Using familiar
+                    navigation patterns and descriptive button labels
+                    instead of unfamiliar symbols.
+                </p>
+            </article>
+
+            <article class="principle-card">
+                <p class="principle-number">04</p>
+                <h3>Perceptible Information</h3>
+                <p>
+                    Communicate essential information through
+                    more than one sensory channel when appropriate.
+                </p>
+                <p class="example">
+                    <strong>Web example:</strong> Providing captions
+                    for videos, alternative text for images, and
+                    written descriptions of form errors.
+                </p>
+            </article>
+
+            <article class="principle-card">
+                <p class="principle-number">05</p>
+                <h3>Tolerance for Error</h3>
+                <p>
+                    Reduce the consequences of unintended actions.
+                </p>
+                <p class="example">
+                    <strong>Web example:</strong> Providing an undo
+                    option after deleting an item or allowing users
+                    to review an order before submitting it.
+                </p>
+            </article>
+
+            <article class="principle-card">
+                <p class="principle-number">06</p>
+                <h3>Low Physical Effort</h3>
+                <p>
+                    Avoid interactions that require unnecessary
+                    or repetitive physical actions.
+                </p>
+                <p class="example">
+                    <strong>Web example:</strong> Providing skip
+                    navigation links so keyboard users do not have
+                    to repeatedly tab through long menus.
+                </p>
+            </article>
+
+            <article class="principle-card">
+                <p class="principle-number">07</p>
+                <h3>Size and Space for Approach and Use</h3>
+                <p>
+                    Provide enough room for comfortable interaction.
+                </p>
+                <p class="example">
+                    <strong>Web example:</strong> Designing large,
+                    well-spaced buttons that are easier to select
+                    on touchscreen devices.
+                </p>
+            </article>
+
+        </div>
+    </section>
+
+    <section class="content-section">
+        <h2>Designing for Human Diversity</h2>
+        <p>
+            Human abilities and circumstances are not fixed.
+            People may experience permanent disabilities,
+            temporary limitations, or situational barriers.
+            A person's ability to interact with a website can
+            change depending on their environment, health,
+            or available technology.
+        </p>
+
+        <div class="diversity-grid">
+
+            <article class="card">
+                <h3>Permanent</h3>
+                <p>
+                    A person who is blind may rely on a screen
+                    reader to navigate a website and understand
+                    its content.
+                </p>
+            </article>
+
+            <article class="card">
+                <h3>Temporary</h3>
+                <p>
+                    A person recovering from a wrist injury may
+                    have difficulty using a mouse and need
+                    alternative navigation methods.
+                </p>
+            </article>
+
+            <article class="card">
+                <h3>Situational</h3>
+                <p>
+                    A person watching a video in a noisy public
+                    environment may depend on captions to
+                    understand its content.
+                </p>
+            </article>
+
+        </div>
+
+        <p>
+            Designers must also consider differences in age,
+            language proficiency, digital literacy, internet
+            connectivity, and device availability. Recognizing
+            this diversity helps developers avoid assumptions
+            about how people will use their websites.
+        </p>
+    </section>
+
+    <section class="content-section">
+        <h2>Accessibility, Usability, and Inclusion</h2>
+        <p>
+            These three concepts are closely related, but each
+            addresses a different aspect of the user experience.
+        </p>
+
+        <dl class="concept-list">
+            <dt>Accessibility</dt>
+            <dd>
+                Removing barriers that prevent people with
+                disabilities from accessing and interacting
+                with digital content.
+            </dd>
+
+            <dt>Usability</dt>
+            <dd>
+                Making a website efficient, understandable,
+                and satisfying to use.
+            </dd>
+
+            <dt>Inclusion</dt>
+            <dd>
+                Considering diverse backgrounds, abilities,
+                circumstances, and experiences so that more
+                people can participate.
+            </dd>
+        </dl>
+
+        <p>
+            A website may be visually appealing and easy for
+            some people to use while still excluding others.
+            Universal design encourages developers to address
+            accessibility, usability, and inclusion together.
+            User-centered design supports this goal by involving
+            real users throughout research, development,
+            and testing.
+        </p>
+    </section>
+
+    <section class="content-section">
+        <h2>How Users Understand Interfaces</h2>
+        <p>
+            Good interaction design helps people understand
+            what actions are available, how to perform them,
+            and what happens afterward. Four important concepts
+            in interaction design are affordances, signifiers,
+            feedback, and constraints.
+        </p>
+
+        <dl class="concept-list">
+            <dt>Affordances</dt>
+            <dd>
+                The actions that an object or interface makes
+                possible. For example, a text field allows
+                a user to enter information.
+            </dd>
+
+            <dt>Signifiers</dt>
+            <dd>
+                Cues that communicate how an element should
+                be used. An underlined link or a clearly
+                labeled button helps users recognize an
+                available action.
+            </dd>
+
+            <dt>Feedback</dt>
+            <dd>
+                Information that communicates the result of
+                an action. A confirmation message after
+                submitting a form tells the user that their
+                information was received.
+            </dd>
+
+            <dt>Constraints</dt>
+            <dd>
+                Limitations that guide users toward appropriate
+                actions. A date picker that prevents users from
+                selecting an unavailable appointment can help
+                reduce mistakes.
+            </dd>
+        </dl>
+    </section>
+
+    <section class="content-section">
+        <h2>Web Standards and Accessibility</h2>
+        <p>
+            Web standards provide a shared foundation for
+            developing websites that work across different
+            browsers, devices, and assistive technologies.
+            Semantic HTML communicates the meaning and
+            structure of content, while CSS controls its
+            visual presentation.
+        </p>
+        <p>
+            The World Wide Web Consortium (W3C) publishes
+            the Web Content Accessibility Guidelines (WCAG),
+            which organize accessibility around four
+            fundamental principles known as POUR.
+        </p>
+
+        <dl class="concept-list">
+            <dt>Perceivable</dt>
+            <dd>
+                Users must be able to receive information
+                through accessible forms of presentation.
+            </dd>
+
+            <dt>Operable</dt>
+            <dd>
+                Users must be able to navigate and interact
+                with interface components.
+            </dd>
+
+            <dt>Understandable</dt>
+            <dd>
+                Content and interactions must be clear
+                and predictable.
+            </dd>
+
+            <dt>Robust</dt>
+            <dd>
+                Content must be compatible with a variety
+                of browsers and assistive technologies.
+            </dd>
+        </dl>
+
+        <p>
+            While accessibility standards provide measurable
+            requirements, universal design encourages developers
+            to continue considering individual needs and
+            improving the overall user experience.
+        </p>
+    </section>
+
+    <section class="content-section">
+        <h2>Sources and Further Reading</h2>
+        <ul class="source-list">
+            <li>
+                <a href="https://design.ncsu.edu/research/center-for-universal-design/">
+                    NC State University: Center for Universal Design
+                </a>
+            </li>
+            <li>
+                <a href="https://www.w3.org/WAI/fundamentals/accessibility-usability-inclusion/">
+                    W3C: Accessibility, Usability, and Inclusion
+                </a>
+            </li>
+            <li>
+                <a href="https://www.w3.org/TR/WCAG22/">
+                    W3C: Web Content Accessibility Guidelines 2.2
+                </a>
+            </li>
+        </ul>
+    </section>
+
+    <section class="callout">
+        <h2>Understanding Is Only the Beginning.</h2>
+        <p>
+            Now that you understand the foundations of universal
+            design, explore why these principles are so important
+            in today's digital world.
+        </p>
+        <a href="why.html" class="button-link">
+            Discover Why Universal Design Matters
+        </a>
+    </section>
+
+</main>
 
     <footer>
         <p>Universal Design Final Project | Brie Brocato</p>
     </footer>
 </body>
+
 </html>
