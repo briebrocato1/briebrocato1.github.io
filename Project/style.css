@@ -25,6 +25,22 @@ body {
 
 }
 
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+nav .sr-only {
+    color: white;
+}
+
 header {
     background-color: var(--pink);
     text-align: center;
@@ -225,6 +241,7 @@ footer {
     color: var(--accent);
     line-height: 1;
     margin: 0 0 16px;
+    display: block;
 }
 
 .principle-card h3 {
@@ -369,7 +386,7 @@ footer {
     margin-bottom: 0;
     }   
 
-/* Accessible comparison table */
+
 
 .table-wrapper {
     overflow-x: auto;
@@ -424,7 +441,7 @@ tbody tr:last-child th, tbody tr:last-child td {
     border-bottom: none;
     }
 
-/* Technical code examples */
+
 
 pre {
     background-color: var(--primary);
@@ -505,7 +522,9 @@ dt code {
 
 
 
-/* Accessible demonstration form */
+footer p {
+    margin: 0 auto;
+}
 
 .demo-form {
     background-color: var(--background);
@@ -577,9 +596,17 @@ legend {
 button.button-link {
     font: inherit;
     font-weight: 700;
+    background-color: var(--primary);
+    color: white;
     border: none;
+    border-radius: 8px;
+    padding: 14px 24px;
     cursor: pointer;
     min-height: 48px;
+}
+
+button.button-link:hover {
+    background-color: var(--accent);
 }
 
 input:focus-visible, button:focus-visible {
@@ -645,9 +672,9 @@ img {
         padding: 40px;
     }
 
-    .principle-card:last-child {
-        grid-column: 1 / -1;
-    }
+.principles-grid > .principle-card:last-child {
+    grid-column: 1 / -1;
+}
 
     .statistics-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
