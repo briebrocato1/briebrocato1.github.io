@@ -2,9 +2,11 @@
 <html lang="en">
 
 <head>
+
+    
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Why | Designing Websites for Everyone</title>
+    <title>Why - Designing Websites for Everyone</title>
 
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,7 +21,7 @@
     <a class="skip-link" href="#main-content">Skip to main content</a>
 
     <header>
-        <p class="eyebrow">02 / Recognize</p>
+        <p class="eyebrow">2 / Recognize</p>
 
         <h1>Why Is Universal Design Important?</h1>
     </header>
@@ -37,67 +39,19 @@
 
     <section class="intro">
         <h2>Access Should Not Be a Privilege.</h2>
-        <p>
-            The internet has become an essential part of education,
-            employment, healthcare, communication, and everyday life.
-            As more services move online, the ability to access
-            digital information becomes increasingly important.
-        </p>
-        <p>
-            Imagine being unable to submit a job application,
-            register for a class, or schedule a medical appointment
-            because a website was not designed to accommodate
-            your needs. For many people, these barriers are a
-            regular part of using the internet.
-        </p>
-        <p>
-            Universal design challenges developers to recognize
-            that their design decisions can determine whether
-            someone is able to participate independently in
-            an increasingly digital society.
-        </p>
-    </section>
+    <p>
+        The internet is an essential part of education, employment,
+        healthcare, and communication. Everyone should be able to
+        access these it and use its resources regardless of their abilities.
+    </p>
+    <p>
+        Imagine being unable to apply for a job, register for a
+        class, or schedule an appointment because a website is inaccessible to you. As web developers, our design decisions can determine
+        whether someone can complete these tasks independently.
+    </p>
+</section>
 
-    <section class="statistics-section">
-        <h2>Accessibility Affects More People Than You Think</h2>
-
-        <div class="statistics-grid">
-            <div class="stat-card">
-                <p class="stat-number">1.3B</p>
-                <p>People worldwide experience significant disability.</p>
-            </div>
-
-            <div class="stat-card">
-                <p class="stat-number">16%</p>
-                <p>Of the global population experiences significant disability.</p>
-            </div>
-
-            <div class="stat-card">
-                <p class="stat-number">1 in 6</p>
-                <p>People worldwide experience significant disability.</p>
-            </div>
-        </div>
-
-        <p class="stat-source">
-            Source:
-            <a href="https://www.who.int/news-room/fact-sheets/detail/disability-and-health">
-                World Health Organization: Disability
-            </a>.
-        </p>
-
-        <p>
-            These figures demonstrate that disability is not an
-            uncommon experience. Additionally, people without
-            permanent disabilities may encounter temporary
-            or situational limitations that affect how they
-            interact with technology.
-        </p>
-        <p>
-            Designing for only one type of user overlooks a
-            significant portion of the population and limits
-            the potential reach of digital products.
-        </p>
-    </section>
+    
 
     <section class="content-section">
         <h2>Understanding Different Accessibility Needs</h2>
@@ -105,7 +59,7 @@
             Disabilities affect how people interact with websites
             in different ways. Even people with similar disabilities
             may have different preferences, abilities, and assistive
-            technologies.
+            technologies, and we need to consider all of those factors when designing a website.
         </p>
 
         <div class="barrier-grid">
@@ -113,9 +67,8 @@
             <article class="card">
                 <h3>Visual Disabilities</h3>
                 <p>
-                    People who are blind, have low vision, or
-                    experience color vision deficiencies may
-                    encounter barriers when information depends
+                    People who have visual impairments deficiencies may
+                    run into barriers when information depends
                     entirely on visual presentation.
                 </p>
                 <p class="example">
@@ -129,14 +82,13 @@
             <article class="card">
                 <h3>Auditory Disabilities</h3>
                 <p>
-                    People who are deaf or hard of hearing may
-                    be excluded when important information is
+                    People who have hearing impairments may
+                    not receive important information when it is
                     communicated exclusively through audio.
                 </p>
                 <p class="example">
                     <strong>Common barriers:</strong> Videos without
-                    captions, podcasts without transcripts, and
-                    notifications that rely only on sound.
+                    captions or podcasts without transcripts..
                 </p>
             </article>
 
@@ -149,7 +101,7 @@
                 </p>
                 <p class="example">
                     <strong>Common barriers:</strong> Small touch
-                    targets, mouse-only interactions, and
+                    targets, interactions for only mouse users, and
                     interfaces that require dragging.
                 </p>
             </article>
@@ -161,7 +113,7 @@
                     processing, and information processing may
                     influence how users understand and navigate
                     digital content.
-                </p>
+                                            </p>
                 <p class="example">
                     <strong>Common barriers:</strong> Complicated
                     navigation, unclear instructions, distracting
@@ -171,32 +123,27 @@
 
         </div>
 
-        <p>
-            Developers should not assume that one accessibility
-            feature will address every user's needs. Providing
-            flexible and predictable interactions allows people
-            to choose methods that work best for them.
-        </p>
+        
     </section>
 
     <section class="content-section">
         <h2>Small Design Decisions Have Real Consequences</h2>
         <p>
-            Accessibility barriers are often created unintentionally.
+            Accessibility barriers are often not created intentionally.
             A developer may overlook a missing form label or remove
             a keyboard focus indicator without considering how
             that decision affects other users.
         </p>
         <p>
             Although these issues may appear minor during
-            development, they can prevent someone from
+            the development process, they can prevent someone from
             completing an important task.
         </p>
 
         <div class="table-wrapper" tabindex="0"
              role="region" aria-label="Accessibility barriers comparison">
 
-            <table>
+                <table>
                 <caption>
                     Examples of digital barriers and their consequences
                 </caption>
@@ -210,7 +157,7 @@
                 </thead>
 
                 <tbody>
-                    <tr>
+                        <tr>
                         <th scope="row">Unlabeled form fields</th>
                         <td>
                             A screen reader user may not know what
@@ -229,7 +176,7 @@
                     </tr>
 
                     <tr>
-                        <th scope="row">Mouse-only navigation</th>
+                        <th scope="row">Mouse only navigations</th>
                         <td>
                             A keyboard user may be unable to
                             access certain pages or features.
@@ -237,11 +184,13 @@
                         <td>Support keyboard navigation.</td>
                     </tr>
 
+
+
                     <tr>
                         <th scope="row">Videos without captions</th>
                         <td>
-                            A deaf or hard-of-hearing student may
-                            miss essential educational content.
+                            A person with heari may
+                            miss essential content.
                         </td>
                         <td>Provide accurate captions.</td>
                     </tr>
@@ -260,37 +209,29 @@
         </div>
 
         <p>
-            These examples illustrate how accessibility is
-            directly connected to independence. An accessible
+            An accessible
             website allows more people to complete tasks without
-            having to request assistance or find an alternative
+            having to ask for assistance or find an alternative
             service.
         </p>
     </section>
 
     <section class="content-section">
         <h2>Accessible Design Benefits Everyone</h2>
-        <p>
-            Consider a curb cut on a sidewalk. Although it
-            provides essential access for wheelchair users,
-            it also benefits parents pushing strollers,
-            travelers carrying luggage, and delivery workers.
-        </p>
-        <p>
-            The same concept applies to digital environments.
-            Features developed to address accessibility needs
-            often improve the experience for a much wider
-            range of users.
-        </p>
+        
 
         <div class="benefit-grid">
+
+
+
+
 
             <article class="principle-card">
                 <h3>Captions</h3>
                 <p>
                     Captions provide access to spoken content
-                    for deaf and hard-of-hearing users. They
-                    also help people studying in quiet spaces,
+                    for users with hearing impairments or audio processing difficulties. They
+                    also can help people studying in quiet spaces,
                     watching videos in noisy environments,
                     or learning another language.
                 </p>
@@ -299,9 +240,9 @@
             <article class="principle-card">
                 <h3>Clear Navigation</h3>
                 <p>
-                    Predictable navigation supports users with
+                    Predictable and consistentnavigation supports users with
                     cognitive disabilities while helping
-                    first-time visitors find information
+                    first time visitors find information
                     more efficiently.
                 </p>
             </article>
@@ -312,7 +253,7 @@
                     Legible fonts, appropriate spacing, and
                     strong contrast support people with low
                     vision while making content easier to
-                    read on smaller screens or in bright sunlight.
+                    read on smaller screens or in bright lighting.
                 </p>
             </article>
 
@@ -324,132 +265,47 @@
                     to their abilities, devices, and personal
                     preferences.
                 </p>
-            </article>
+                        </article>
 
         </div>
     </section>
 
-    <section class="content-section">
-        <h2>Accessibility Encourages Better Development</h2>
-        <p>
-            Universal design is not only a social responsibility.
-            It also encourages developers and organizations
-            to create more adaptable and sustainable products.
-        </p>
-        <p>
-            According to the World Wide Web Consortium, investing
-            in accessibility can encourage innovation, expand
-            the audience for digital products, strengthen an
-            organization's reputation, and reduce legal risks.
-        </p>
-
-        <dl class="concept-list">
-
-            <dt>Innovation</dt>
-            <dd>
-                Considering different user needs encourages
-                designers to explore more flexible and creative
-                solutions rather than relying on assumptions
-                about how technology should be used.
-            </dd>
-
-            <dt>Broader Audience</dt>
-            <dd>
-                Accessible websites allow more people to become
-                customers, students, employees, and active
-                participants in digital communities.
-            </dd>
-
-            <dt>Long-Term Development</dt>
-            <dd>
-                Incorporating accessibility from the beginning
-                can reduce the need for expensive redesigns
-                and corrections after a product has launched.
-            </dd>
-
-            <dt>Social Responsibility</dt>
-            <dd>
-                Organizations demonstrate a commitment to
-                inclusion when their digital products allow
-                people with different abilities to participate
-                independently.
-            </dd>
-
-        </dl>
-    </section>
 
     <section class="content-section">
-        <h2>Our Responsibility as Designers and Developers</h2>
-        <p>
-            As the next generation of technology professionals,
-            we have the opportunity to influence how people
-            experience the internet. Every decision we make,
-            from choosing a color palette to writing an HTML
-            element, can either introduce or remove barriers.
-        </p>
-        <p>
-            Accessibility should be considered during research,
-            planning, design, implementation, and testing.
-            Waiting until a website is finished makes it easier
-            to overlook important user needs and harder to
-            correct fundamental design problems.
-        </p>
-        <p>
-            Developers should also involve people with disabilities
-            in the design process whenever possible. Automated
-            tools can identify many technical issues, but they
-            cannot fully represent the experiences of real users.
-        </p>
-        <p>
-            Advocating for accessibility within development
-            teams, classrooms, and organizations can help
-            establish inclusive design as a standard expectation
-            rather than an optional improvement.
-        </p>
-    </section>
+    <h2>Our Responsibility as Designers and Developers</h2>
+    <p>
+        As the next generation of developers and designers,
+        we have the opportunity to make the web more inclusive.
+        Every design decision can either create or remove barriers.
+    </p>
+    <p>
+        Accessibility should be considered from the beginning
+        of development rather than added after a website is finished.
+        Involving people with different abilities in design and
+        testing can help identify barriers we might otherwise miss.
+    </p>
+    <p>
+        By advocating for universal design, we can help make
+        accessibility a standard practice rather than an optional feature.
+    </p>
+</section>
 
-    <section class="content-section">
-        <h2>Sources and Further Reading</h2>
+    
 
-        <ul class="source-list">
-            <li>
-                <a href="https://www.who.int/news-room/fact-sheets/detail/disability-and-health">
-                    World Health Organization: Disability
-                </a>
-            </li>
 
-            <li>
-                <a href="https://www.w3.org/WAI/business-case/">
-                    W3C: The Business Case for Digital Accessibility
-                </a>
-            </li>
 
-            <li>
-                <a href="https://www.w3.org/WAI/planning-and-managing/initiate/">
-                    W3C: Initiating Accessibility Within Organizations
-                </a>
-            </li>
-        </ul>
-    </section>
 
     <section class="callout">
-        <h2>Good Design Leaves Fewer People Behind.</h2>
-        <p>
-            Accessibility begins with recognizing barriers,
-            but meaningful change requires action. Explore
-            practical techniques that you can apply to your
-            next website.
-        </p>
-
-        <a href="how.html" class="button-link">
-            Learn How to Build Accessible Websites
-                </a>
-    </section>
+    <h2>How Can We Make the Web More Accessible?</h2>
+    <a href="how.html" class="button-link">
+        Learn How to Build Accessible Websites
+    </a>
+</section>
 
 </main>
 
     <footer>
-        <p>Universal Design Final Project | Brie Brocato</p>
+        <p>Universal Design Final Project - Brie Brocato</p>
     </footer>
 </body>
 

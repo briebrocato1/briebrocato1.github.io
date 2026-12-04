@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>How | Designing Websites for Everyone</title>
+    <title>How - Designing Websites for Everyone</title>
 
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,7 +19,7 @@
     <a class="skip-link" href="#main-content">Skip to main content</a>
 
     <header>
-        <p class="eyebrow">03 / Create</p>
+        <p class="eyebrow">3 / Create</p>
         <h1>How to Implement Universal Design</h1>
 
     </header>
@@ -36,23 +36,16 @@
 <main id="main-content" tabindex="-1">
 
     <section class="intro">
-        <h2>Accessibility Starts Before You Write Code.</h2>
-        <p>
-            Creating an accessible website involves more than
-            correcting errors at the end of development.
-            Universal design should influence every stage of
-            the process, from initial research and planning
-            to implementation and testing.
-        </p>
-        <p>
-            The following techniques provide a starting point
-            for designers and developers who want to create
-            websites that accommodate a wider range of users.
-        </p>
-    </section>
+    <h2>Accessibility Starts Before You Write Code.</h2>
+    <p>
+        Universal design should be considered throughout the entire
+        development process. Here are some ways to make your website
+        more accessible.
+    </p>
+</section>
 
     <section class="content-section">
-        <h2>01. Plan Around Your Users</h2>
+        <h2>1. Plan Around Your Users</h2>
         <p>
             Before designing an interface, consider who will
             use the website, what information they need,
@@ -73,7 +66,7 @@
             <dd>
                 Organize content into logical categories
                 so users can locate information without
-                unnecessary effort.
+                extra effort.
             </dd>
 
             <dt>Content Mapping</dt>
@@ -85,94 +78,46 @@
 
             <dt>Wireframing</dt>
             <dd>
-                Create preliminary layouts that establish
+                Create layouts that establish
                 content hierarchy, navigation, and interaction
                 patterns before adding visual details.
             </dd>
         </dl>
 
-        <p class="example">
-            <strong>Design tip:</strong> Begin by identifying
-            the most important tasks users need to accomplish.
-            Design the interface around those tasks rather
-            than around decorative elements.
-        </p>
+
     </section>
 
     <section class="content-section">
-        <h2>02. Make Visual Design Accessible</h2>
-        <p>
-            Typography, spacing, and color influence how easily
-            users can perceive and understand information.
-            An attractive website should not sacrifice
-            readability for appearance.
-        </p>
+    <h2>2. Make Visual Design Accessible</h2>
 
-        <h3>Color Contrast</h3>
-        <p>
-            WCAG 2.2 Level AA requires a contrast ratio of
-            at least 4.5:1 for normal text and 3:1 for
-            large text. Important interface components
-            generally require a contrast ratio of at least
-            3:1 against adjacent colors.
-        </p>
+    <h3>Color Contrast</h3>
+    <p>
+        Maintain a contrast ratio of at least 4.5:1 for normal
+        text and 3:1 for large text to meet WCAG AA standards.
+    </p>
 
-        <div class="contrast-grid">
-            <div class="comparison-card">
-                <h3>Poor Contrast</h3>
-                <div class="contrast-sample poor-contrast"
-                     aria-hidden="true">
-                    Sample text
-                </div>
-                <p>
-                    Light gray text on a white background
-                    can be difficult to distinguish.
-                </p>
-            </div>
+    <h3>Typography and Spacing</h3>
+    <ul class="practice-list">
+        <li>Choose easy to read fonts.</li>
+        <li>Use units such as rem for font sizes.</li>
+        <li>Provide enough space between lines and elements.</li>
+        <li>Use headings to organize content.</li>
+        <li>Allow users to resize text without losing content.</li>
+    </ul>
 
-            <div class="comparison-card">
-                <h3>Better Contrast</h3>
-                <div class="contrast-sample good-contrast">
-                    Sample text
-                </div>
-                <p>
-                    Dark text on a light background makes
-                    information easier to perceive.
-                </p>
-            </div>
-        </div>
-
-        <h3>Typography and Spacing</h3>
-        <ul class="practice-list">
-            <li>Choose clear, legible typefaces.</li>
-            <li>Use relative units such as rem for font sizes.</li>
-            <li>Provide comfortable spacing between lines.</li>
-            <li>Limit excessively long lines of text.</li>
-            <li>Use headings to break up lengthy content.</li>
-            <li>Allow users to resize text without losing content.</li>
-        </ul>
-
-        <h3>Do Not Rely on Color Alone</h3>
-        <p>
-            Color can help communicate meaning, but it should
-            not be the only indicator of an error, selected
-            option, or important message. Combine color with
-            text, icons, underlining, or other meaningful cues.
-        </p>
-
-        <p class="example">
-            <strong>Example:</strong> Instead of displaying
-            an invalid form field with only a red border,
-            include a message explaining what needs to
-            be corrected.
-        </p>
-    </section>
+    <h3>Use More Than Color</h3>
+    <p>
+        Do not rely on color to communicate information.
+        For example, include an error message instead of only
+        displaying a red border around an invalid form field.
+    </p>
+</section>
 
     <section class="content-section">
-        <h2>03. Write Meaningful Semantic HTML</h2>
+        <h2>3. Write Meaningful Semantic HTML</h2>
         <p>
             Semantic HTML describes the purpose and structure
-            of content rather than simply controlling its
+            of content instead of simply controlling its
             appearance. Browsers and assistive technologies
             use this information to help users navigate
             websites.
@@ -194,7 +139,7 @@
             <dd>Groups related content around a topic.</dd>
 
             <dt><code>&lt;article&gt;</code></dt>
-            <dd>Identifies self-contained content.</dd>
+            <dd>Identifies self contained content.</dd>
 
             <dt><code>&lt;footer&gt;</code></dt>
             <dd>Provides information about a page or section.</dd>
@@ -202,7 +147,7 @@
 
         <h3>Use Native Interactive Elements</h3>
         <p>
-            Native HTML elements provide built-in accessibility
+            Native HTML elements provide built in accessibility
             features. For example, a button supports keyboard
             interaction and communicates its role to assistive
             technologies without requiring custom behavior.
@@ -239,8 +184,8 @@
             Headings communicate relationships between topics.
             Use an H1 for the main page title, H2 elements
             for major sections, and H3 elements for subsections.
-            Choose heading levels based on structure rather
-            than visual size.
+            Choose heading levels based on structure istead
+            of visual size.
         </p>
 
         <pre><code>&lt;h1&gt;Page Title&lt;/h1&gt;
@@ -269,9 +214,8 @@
     </section>
 
     <section class="content-section">
-        <h2>04. Support Keyboard Navigation</h2>
+        <h2>. Support Keyboard Navigation</h2>
         <p>
-            Not everyone navigates websites using a mouse.
             Some users rely on keyboards, alternative input
             devices, or assistive technologies.
             Interactive elements should be reachable and
@@ -316,97 +260,58 @@ input:focus-visible {
             values to manually rearrange keyboard navigation.
         </p>
 
-        <p class="example">
-            <strong>Try it yourself:</strong> Press Tab on
-            this website to move between interactive elements.
-            Press Shift + Tab to move backward and Enter
-            to activate a focused link.
-        </p>
     </section>
 
     <section class="content-section">
-        <h2>05. Make Images and Links Meaningful</h2>
+    <h2>5. Make Images, Links, and Media Accessible</h2>
 
-        <h3>Alternative Text</h3>
-        <p>
-            Alternative text communicates the purpose of
-            informative images to people who cannot see them.
-            Effective alternative text should describe the
-            information that matters in the surrounding context.
-        </p>
+    <h3>Alternative Text</h3>
+    <p>
+        Provide descriptive alternative text for informative
+        images and empty alt attributes for decorative images.
+    </p>
 
-        <pre><code>&lt;img src="campus.jpg"
-     alt="Students walking across
-          a university campus"&gt;</code></pre>
+    <pre><code>&lt;img src="campus.jpg"
+     alt="Students walking across campus"&gt;
 
-        <p>
-            Decorative images that do not communicate
-            additional information should generally have
-            an empty alt attribute.
-        </p>
+&lt;img src="decoration.svg" alt=""&gt;</code></pre>
 
-        <pre><code>&lt;img src="decoration.svg" alt=""&gt;</code></pre>
+    <h3>Descriptive Links</h3>
+    <p>
+        Use link text that describes its destination instead
+        of vague phrases like "click here."
+    </p>
 
-        <h3>Descriptive Links</h3>
-        <p>
-            Screen reader users may navigate through a list
-            of links without reading the surrounding content.
-            Link text should communicate its destination
-            or purpose.
-        </p>
-
-        <div class="comparison-grid">
-            <div class="comparison-card">
-                <h3>Avoid</h3>
-                <pre><code>&lt;a href="guide.html"&gt;
-    Click here
-&lt;/a&gt;</code></pre>
-            </div>
-
-            <div class="comparison-card">
-                <h3>Prefer</h3>
-                <pre><code>&lt;a href="guide.html"&gt;
+    <pre><code>&lt;a href="guide.html"&gt;
     Read the accessibility guide
 &lt;/a&gt;</code></pre>
-            </div>
-        </div>
 
-        <h3>Accessible Multimedia</h3>
-        <p>
-            Provide accurate captions for video content,
-            transcripts for audio-only content, and audio
-            descriptions when important visual information
-            is not communicated through existing audio.
-        </p>
-    </section>
+    <h3>Accessible Multimedia</h3>
+    <p>
+        Provide captions for videos, transcripts for audio,
+        and audio descriptions when needed.
+    </p>
+</section>
 
-    <section class="content-section">
-        <h2>06. Create Accessible Forms</h2>
-        <p>
-            Forms allow users to complete important tasks,
-            including registering for services, purchasing
-            products, and submitting information.
-            Accessible forms should clearly communicate
-            what information is required and how errors
-            can be corrected.
-        </p>
+<section class="content-section">
+        <!-- <h2>06. Create Accessible Forms</h2> -->
+ 
 
-        <ul class="practice-list">
-            <li>Associate each input with a visible label.</li>
-            <li>Identify required fields using text.</li>
-            <li>Provide clear instructions before submission.</li>
-            <li>Group related inputs using fieldset and legend.</li>
-            <li>Explain errors using descriptive messages.</li>
-            <li>Support keyboard navigation.</li>
-        </ul>
+        <h2>6. Create Accessible Forms</h2>
+
+<ul class="practice-list">
+    <li>Provide a visible label for every input.</li>
+    <li>Clearly identify required fields.</li>
+    <li>Group related inputs using fieldset and legend.</li>
+    <li>Provide clear instructions and error messages.</li>
+    <li>Support keyboard navigation.</li>
+</ul>
 
         <h3>Interactive Example: Accessible Form</h3>
-        <p id="form-instructions">
-            Try navigating this demonstration form using
-            your keyboard. Fields marked required must
-            be completed. This demonstration does not
-            collect or transmit your information.
-        </p>
+<p id="form-instructions">
+    Try completing this form using only your keyboard.
+    Use sample information rather than personal details.
+</p>
 
         <form id="demo-form"
               class="demo-form"
@@ -494,29 +399,16 @@ input:focus-visible {
        required&gt;</code></pre>
     </section>
 
+
     <section class="content-section">
-        <h2>07. Design Mobile First</h2>
-        <p>
-            Mobile-first design begins with a layout intended
-            for smaller screens and progressively introduces
-            more complex layouts as screen space becomes
-            available.
-        </p>
-        <p>
-            This approach encourages developers to prioritize
-            essential content while accommodating different
-            devices, screen sizes, and interaction methods.
-        </p>
+    <h2>7. Design Mobile First</h2>
+    <p>
+        Design for smaller screens first, then adapt the
+        layout for larger devices using CSS Grid, Flexbox,
+        and media queries.
+    </p>
 
-        <h3>Use Flexible Layouts</h3>
-        <p>
-            CSS Grid and Flexbox allow content to adapt
-            without relying on fixed-width layouts.
-            Media queries can introduce additional columns
-            when sufficient space becomes available.
-        </p>
-
-        <pre><code>.card-grid {
+    <pre><code>.card-grid {
     display: grid;
     grid-template-columns: 1fr;
     gap: 20px;
@@ -529,150 +421,57 @@ input:focus-visible {
     }
 }</code></pre>
 
-        <h3>Responsive Design Practices</h3>
+    <h3>Responsive Design Practices</h3>
 
-        <ul class="practice-list">
-            <li>Begin with a single-column mobile layout.</li>
-            <li>Use flexible widths rather than fixed widths.</li>
-            <li>Allow images to resize within their containers.</li>
-            <li>Provide sufficiently large touch targets.</li>
-            <li>Avoid unnecessary horizontal scrolling.</li>
-            <li>Test portrait and landscape orientations.</li>
-            <li>Respect reduced-motion preferences.</li>
-        </ul>
-
-        <p class="example">
-            <strong>Notice this website:</strong> The cards
-            throughout this website stack vertically on
-            smaller screens and expand into multiple columns
-            when additional space becomes available.
-        </p>
-    </section>
+    <ul class="practice-list">
+        <li>Start with a single-column layout.</li>
+        <li>Use flexible widths and responsive images.</li>
+        <li>Provide large, well-spaced touch targets.</li>
+        <li>Avoid unnecessary horizontal scrolling.</li>
+        <li>Test different screen sizes and orientations.</li>
+        <li>Respect reduced-motion preferences.</li>
+    </ul>
+</section>
 
     <section class="content-section">
-        <h2>08. Test, Evaluate, and Improve</h2>
-        <p>
-            Accessibility is an ongoing process. Automated
-            evaluation tools can identify many technical
-            problems, but manual testing and feedback
-            from real users are also necessary.
-        </p>
+    <h2>8. Test Your Website</h2>
+    <p>
+        Use both automated tools and manual testing to
+        identify accessibility issues.
+    </p>
 
-        <dl class="concept-list">
+    <ul class="practice-list">
+        <li>
+            Check HTML using the
+            <a href="https://validator.w3.org/nu/">
+                Nu HTML Validator
+            </a>.
+        </li>
+        <li>
+            Check accessibility using
+            <a href="https://wave.webaim.org/">WAVE</a>.
+        </li>
+        <li>Review the heading hierarchy and page structure.</li>
+        <li>Navigate the website using only a keyboard.</li>
+        <li>Test with a screen reader such as VoiceOver.</li>
+        <li>Test mobile, tablet, and desktop layouts.</li>
+        <li>Gather feedback from users with different abilities.</li>
+    </ul>
 
-            <dt>HTML Validation</dt>
-            <dd>
-                Use the
-                <a href="https://validator.w3.org/nu/">
-                    Nu HTML Validator
-                </a>
-                to identify invalid markup.
-            </dd>
+    <p class="example">
+        <strong>Remember:</strong> Passing automated tests
+        does not guarantee that a website is fully accessible.
+    </p>
+</section>
 
-            <dt>Automated Accessibility Testing</dt>
-            <dd>
-                Use
-                <a href="https://wave.webaim.org/">
-                    WAVE
-                </a>
-                to identify potential accessibility issues,
-                including missing labels, contrast problems,
-                and structural errors.
-            </dd>
-
-            <dt>Document Structure</dt>
-            <dd>
-                Review the heading hierarchy and landmarks
-                to ensure the page has a logical structure.
-            </dd>
-
-            <dt>Keyboard Testing</dt>
-            <dd>
-                Navigate without a mouse. Verify that all
-                interactive elements are reachable,
-                operable, and visibly focused.
-            </dd>
-
-            <dt>Screen Reader Testing</dt>
-            <dd>
-                Use assistive technology such as VoiceOver
-                or NVDA to evaluate how headings, links,
-                forms, images, and other content are announced.
-            </dd>
-
-            <dt>Responsive Testing</dt>
-            <dd>
-                Test different screen sizes, zoom levels,
-                and device orientations to identify layout
-                and readability problems.
-            </dd>
-
-            <dt>User Testing</dt>
-            <dd>
-                Involve people with different abilities
-                and experiences to identify barriers that
-                automated tools may overlook.
-            </dd>
-
-        </dl>
-
-        <p class="example">
-            <strong>Remember:</strong> Passing an automated
-            accessibility test does not guarantee that a
-            website is accessible to everyone.
-        </p>
-    </section>
-
-    <section class="content-section">
-        <h2>Sources and Further Reading</h2>
-
-        <ul class="source-list">
-            <li>
-                <a href="https://www.w3.org/TR/WCAG22/">
-                    W3C: Web Content Accessibility Guidelines 2.2
-                </a>
-            </li>
-
-            <li>
-                <a href="https://www.w3.org/WAI/tutorials/">
-                    W3C: Web Accessibility Tutorials
-                </a>
-            </li>
-
-            <li>
-                <a href="https://www.w3.org/WAI/tips/developing/">
-                    W3C: Developing for Web Accessibility
-                </a>
-            </li>
-
-            <li>
-                <a href="https://webaim.org/techniques/">
-                    WebAIM: Web Accessibility Techniques
-                </a>
-            </li>
-
-            <li>
-                <a href="https://www.w3.org/WAI/test-evaluate/">
-                    W3C: Evaluating Web Accessibility
-                </a>
-            </li>
-        </ul>
-    </section>
+    
 
     <section class="callout">
-        <h2>Build a Better Web.</h2>
-        <p>
-            Universal design is not a single feature or
-            a checklist completed at the end of a project.
-            It is a commitment to considering human diversity
-            throughout the development process.
-            Start with your next design decision.
-        </p>
-
-        <a href="index.html" class="button-link">
-            Return to Home
-        </a>
-    </section>
+    <h2>Build a Better Web.</h2>
+    <a href="index.html" class="button-link">
+        Return to Home
+    </a>
+</section>
 
 </main>
 
